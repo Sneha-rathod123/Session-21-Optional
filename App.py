@@ -176,8 +176,3 @@ st.success(
 )
 
 
-# Q10: Complete Streamlit House Price Prediction App
-
-# This app takes house details from the user and predicts the house price.
-# It uses the trained Linear Regression model and StandardScaler for prediction.
-# Run the app using: streamlit run App.py
